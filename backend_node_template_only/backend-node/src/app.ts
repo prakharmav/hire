@@ -7,8 +7,26 @@ import { jobsRouter } from "./modules/jobs/jobs.routes.js";
 import { candidatesRouter } from "./modules/candidates/candidates.routes.js";
 import { rankingRouter } from "./modules/ranking/ranking.routes.js";
 import { explainabilityRouter } from "./modules/explainability/explainability.routes.js";
+import jwt from "jsonwebtoken";
+import { env } from "./config/env.js";
+import { requireAuth } from "./middleware/auth.js";
+import { authRouter } from "./modules/auth/auth.routes.js";
+import path from "path";
+import { fileURLToPath } from "url";
 
 export const app = express();
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const frontendDir = path.resolve(__dirname, "../../../frontend");
+
+const getCookieToken = (req: express.Request): string | undefined => {
+  if (!req.headers.cookie) return undefined;
+  const cookies = Object.fromEntries(
+    req.headers.cookie.split(";").map((c) => c.trim().split("="))
+  );
+  return cookies["access_token"];
+};
 
 app.disable("x-powered-by");
 app.use(helmetMiddleware);
@@ -17,20 +35,56 @@ app.use(express.json({ limit: bodyLimit }));
 app.use(express.urlencoded({ extended: true, limit: bodyLimit }));
 app.use(apiRateLimiter);
 app.use(pinoHttp({ logger }));
-app.use(express.static("public"));
+
+// Serve login page for unauthenticated browser requests before serving static assets
+app.use((req, res, next) => {
+  // Only intercept GET requests for HTML navigation routes
+  if (req.method !== "GET") return next();
+  const p = req.path;
+  const isHtmlRoute = 
+    p === "/" || 
+    p === "/index.html" || 
+    p.startsWith("/jobs") || 
+    p === "/analytics" || 
+    p === "/compare" || 
+    p === "/candidates";
+
+  if (!isHtmlRoute) {
+    return next();
+  }
+
+  const token = getCookieToken(req);
+  let authenticated = false;
+
+  if (token) {
+    try {
+      jwt.verify(token, env.JWT_ACCESS_SECRET);
+      authenticated = true;
+    } catch (e) {
+      // Token expired or invalid
+    }
+  }
+
+  if (!authenticated) {
+    return res.sendFile(path.resolve(frontendDir, "login.html"));
+  }
+
+  next();
+});
+
+app.use(express.static(frontendDir));
 
 app.get("/health", (_req, res) => {
   res.json({ success: true, data: { status: "ok", service: "hiregraph-ai-backend" } });
 });
 
-app.use("/api/jobs", jobsRouter);
-app.use("/api/candidates", candidatesRouter);
-app.use("/api/rank", rankingRouter);
-app.use("/api/explain", explainabilityRouter);
+app.use("/api/auth", authRouter);
+app.use("/api/jobs", requireAuth, jobsRouter);
+app.use("/api/candidates", requireAuth, candidatesRouter);
+app.use("/api/rank", requireAuth, rankingRouter);
+app.use("/api/explain", requireAuth, explainabilityRouter);
 
 import fs from "fs";
-import path from "path";
-import { fileURLToPath } from "url";
 import { rankCandidateForJob } from "./modules/ranking/ranking.service.js";
 
 // In-memory feedback storage
@@ -48,7 +102,7 @@ const loadJSONData = () => {
 };
 
 // POST /api/compare -> pairwise candidate comparison
-app.post("/api/compare", (req, res) => {
+app.post("/api/compare", requireAuth, (req, res) => {
   const { job_id: jobId, candidate_a: aId, candidate_b: bId } = req.body;
   const { jobs, candidates } = loadJSONData();
 
@@ -105,7 +159,7 @@ app.post("/api/compare", (req, res) => {
 });
 
 // GET /api/analytics/:jobId -> get metrics dashboard
-app.get("/api/analytics/:jobId", (req, res) => {
+app.get("/api/analytics/:jobId", requireAuth, (req, res) => {
   const { jobId } = req.params;
   const { jobs, candidates } = loadJSONData();
   const job = jobs.find((j: any) => j.id === jobId);
@@ -151,7 +205,7 @@ app.get("/api/analytics/:jobId", (req, res) => {
 });
 
 // POST /api/feedback -> log recruiter feedback
-app.post("/api/feedback", (req, res) => {
+app.post("/api/feedback", requireAuth, (req, res) => {
   const { job_id: jobId, candidate_id: candidateId, label, note } = req.body;
   if (!feedbackStore[jobId]) {
     feedbackStore[jobId] = [];
@@ -165,13 +219,13 @@ app.post("/api/feedback", (req, res) => {
 });
 
 // GET /api/feedback/:jobId -> retrieve feedback list
-app.get("/api/feedback/:jobId", (req, res) => {
+app.get("/api/feedback/:jobId", requireAuth, (req, res) => {
   const { jobId } = req.params;
-  return res.json(feedbackStore[jobId] || []);
+  return res.json(feedbackStore[jobId as string] || []);
 });
 
 // POST /api/copilot -> copilot conversation endpoint
-app.post("/api/copilot", (req, res) => {
+app.post("/api/copilot", requireAuth, (req, res) => {
   const { job_id: jobId, question } = req.body;
   const { jobs, candidates } = loadJSONData();
   const job = jobs.find((j: any) => j.id === jobId);
@@ -218,6 +272,34 @@ app.post("/api/copilot", (req, res) => {
     answer,
     referenced_candidates
   });
+});
+
+// Fallback to index.html for SPA routes (registered after API routes and before errorHandler)
+app.use((req, res, next) => {
+  // If it's an API request, let it fall through
+  if (req.path.startsWith("/api/")) {
+    return next();
+  }
+  // Only intercept GET requests for SPA navigation
+  if (req.method !== "GET") return next();
+  
+  // Verify authentication before serving index.html
+  const token = getCookieToken(req);
+  let authenticated = false;
+  if (token) {
+    try {
+      jwt.verify(token, env.JWT_ACCESS_SECRET);
+      authenticated = true;
+    } catch (e) {
+      // Invalid token
+    }
+  }
+  
+  if (!authenticated) {
+    return res.sendFile(path.resolve(frontendDir, "login.html"));
+  }
+  
+  res.sendFile(path.resolve(frontendDir, "index.html"));
 });
 
 app.use(errorHandler);

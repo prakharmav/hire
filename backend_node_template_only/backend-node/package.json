@@ -38,6 +38,7 @@
     "supertest": "latest",
     "tsx": "latest",
     "typescript": "latest",
-    "vitest": "latest"
+    "vitest": "latest",
+    "xlsx": "^0.18.5"
   }
 }
