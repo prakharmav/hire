@@ -1,0 +1,2798 @@
+[
+  {
+    "id": "c-ananya",
+    "name": "Ananya Sharma",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru",
+    "email": "ananya.sharma@example.com",
+    "avatar_seed": "ananya",
+    "total_experience_years": 4.5,
+    "summary": "ML engineer with 4.5 years building production ML systems in fintech. Owned fraud detection models serving 2M+ daily transactions. Strong PyTorch + deployment background.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "MLflow",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      },
+      {
+        "name": "Kafka",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "Feature Engineering",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "XGBoost",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Real-time Fraud Detection",
+        "description": "Built a real-time fraud detection model serving 2M+ daily transactions. Deployed via FastAPI on Docker + AWS ECS. Reduced false positives by 32%.",
+        "tech_stack": [
+          "Python",
+          "PyTorch",
+          "Kafka",
+          "FastAPI",
+          "Docker",
+          "AWS"
+        ],
+        "impact": "Reduced FP by 32%, saved ~$1.2M annually",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Fintech"
+      },
+      {
+        "name": "Credit Risk Scorecard",
+        "description": "XGBoost-based scorecard with MLflow tracking, SHAP explanations and weekly retraining.",
+        "tech_stack": [
+          "Python",
+          "XGBoost",
+          "MLflow",
+          "SQL"
+        ],
+        "impact": "ROC-AUC 0.91; deployed to 5 banking partners",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Fintech"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Northwind Capital",
+        "title": "ML Engineer",
+        "start_year": 2023,
+        "end_year": null,
+        "description": "Owned fraud detection platform, mentored 2 junior engineers.",
+        "domain": "Fintech",
+        "seniority_level": 4
+      },
+      {
+        "company": "PayCircle",
+        "title": "Junior Data Scientist",
+        "start_year": 2021,
+        "end_year": 2023,
+        "description": "Built churn and LTV models. Migrated ML pipelines to AWS.",
+        "domain": "Fintech",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "NIT Trichy",
+        "year": 2021
+      }
+    ],
+    "achievements": [
+      "Kaggle Expert",
+      "Speaker at PyData Bengaluru 2024"
+    ],
+    "certifications": [
+      "AWS ML Specialty"
+    ],
+    "github_active": true,
+    "domains": [
+      "fintech",
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.328880+00:00"
+  },
+  {
+    "id": "c-rahul",
+    "name": "Rahul Verma",
+    "title": "Applied NLP Engineer",
+    "location": "Remote",
+    "email": null,
+    "avatar_seed": "rahul",
+    "total_experience_years": 3.0,
+    "summary": "NLP engineer specialising in RAG systems and LLM evaluation. Built retrieval pipelines over 10M+ enterprise docs. Passionate about prompt evaluation rigour.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "NLP",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "LLM",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "LangChain",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Transformers",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Vector Search",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "RAG",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Qdrant",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Embeddings",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "HuggingFace",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Enterprise RAG Copilot",
+        "description": "Designed a multi-tenant RAG system on Qdrant + OpenAI with hybrid BM25/dense retrieval and LLM-as-judge evaluation harness. Serves 12 enterprise customers.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "Qdrant",
+          "FastAPI",
+          "OpenAI"
+        ],
+        "impact": "P50 latency 380ms; answer-correctness 84%",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "AI/ML"
+      },
+      {
+        "name": "LLM Eval Toolkit",
+        "description": "Open-source toolkit for RAG evaluation: faithfulness, context-precision, answer-recall.",
+        "tech_stack": [
+          "Python",
+          "HuggingFace",
+          "Transformers"
+        ],
+        "impact": "500+ GitHub stars",
+        "deployed": false,
+        "has_metrics": true,
+        "domain": "AI/ML"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Vega AI Labs",
+        "title": "NLP Engineer",
+        "start_year": 2023,
+        "end_year": null,
+        "description": "Lead RAG team of 3.",
+        "domain": "AI/ML",
+        "seniority_level": 3
+      },
+      {
+        "company": "Searchwise",
+        "title": "ML Engineer Intern \u2192 Junior",
+        "start_year": 2022,
+        "end_year": 2023,
+        "description": "Built semantic search using BERT.",
+        "domain": "AI/ML",
+        "seniority_level": 2
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Tech",
+        "field": "Artificial Intelligence",
+        "institution": "IIT Hyderabad",
+        "year": 2022
+      }
+    ],
+    "achievements": [
+      "Published NLP paper at ACL 2024 workshop"
+    ],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.328908+00:00"
+  },
+  {
+    "id": "c-priya",
+    "name": "Priya Iyer",
+    "title": "Senior Backend Engineer",
+    "location": "Hyderabad",
+    "email": null,
+    "avatar_seed": "priya",
+    "total_experience_years": 5.0,
+    "summary": "Backend engineer with 5 years building Python/FastAPI services at scale. Strong on API design, PostgreSQL performance, and Kubernetes operations.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PostgreSQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "REST API",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubernetes",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Redis",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Celery",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "GraphQL",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Patient Records API",
+        "description": "Designed a HIPAA-compliant FastAPI service for patient records with row-level access control, audit logs, and PostgreSQL row-level security.",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker",
+          "Kubernetes"
+        ],
+        "impact": "P99 latency 120ms across 50M+ records",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Healthcare"
+      },
+      {
+        "name": "Event Bus Migration",
+        "description": "Migrated monolith to event-driven architecture using Kafka + Celery.",
+        "tech_stack": [
+          "Python",
+          "Kafka",
+          "Celery",
+          "Redis"
+        ],
+        "impact": "Reduced API tail latency 4x",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Lumen Health",
+        "title": "Senior Backend Engineer",
+        "start_year": 2024,
+        "end_year": null,
+        "description": "Led API platform team of 4.",
+        "domain": "Healthcare",
+        "seniority_level": 4
+      },
+      {
+        "company": "Zentra",
+        "title": "Backend Engineer",
+        "start_year": 2020,
+        "end_year": 2024,
+        "description": "Built billing and notification services.",
+        "domain": "SaaS",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Information Technology",
+        "institution": "VIT Vellore",
+        "year": 2020
+      }
+    ],
+    "achievements": [
+      "Led migration that reduced infra cost by 28%"
+    ],
+    "certifications": [
+      "CKAD"
+    ],
+    "github_active": true,
+    "domains": [
+      "healthcare",
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.328931+00:00"
+  },
+  {
+    "id": "c-vikram",
+    "name": "Vikram Reddy",
+    "title": "MLOps Lead",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "vikram",
+    "total_experience_years": 6.0,
+    "summary": "MLOps lead with 6 years building model serving platforms. Reduced model deploy time from weeks to hours at two fintech companies.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubernetes",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "CI/CD",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "MLflow",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Airflow",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Terraform",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Model Monitoring",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubeflow",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      },
+      {
+        "name": "Model Deployment",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Unified Model Serving Platform",
+        "description": "Built K8s-based model serving with autoscaling, canary releases, MLflow registry integration, and Prometheus-based drift detection.",
+        "tech_stack": [
+          "Python",
+          "Kubernetes",
+          "MLflow",
+          "Terraform",
+          "AWS"
+        ],
+        "impact": "Reduced model deploy time from 2 weeks to 4 hours; 20+ models in production",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Fintech"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Northwind Capital",
+        "title": "MLOps Lead",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "Led platform team of 3.",
+        "domain": "Fintech",
+        "seniority_level": 5
+      },
+      {
+        "company": "DataForge",
+        "title": "DevOps Engineer",
+        "start_year": 2019,
+        "end_year": 2022,
+        "description": "Infrastructure-as-code rollout across 30+ services.",
+        "domain": "Fintech",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "BITS Pilani",
+        "year": 2019
+      }
+    ],
+    "achievements": [
+      "Speaker at KubeCon India 2024"
+    ],
+    "certifications": [
+      "CKA",
+      "AWS DevOps Pro"
+    ],
+    "github_active": true,
+    "domains": [
+      "fintech"
+    ],
+    "created_at": "2026-06-30T17:43:58.328951+00:00"
+  },
+  {
+    "id": "c-isha",
+    "name": "Isha Kapoor",
+    "title": "Junior Data Scientist",
+    "location": "Mumbai",
+    "email": null,
+    "avatar_seed": "isha",
+    "total_experience_years": 1.5,
+    "summary": "Analyst-turned-DS with 1.5 yrs at an e-commerce company. Strong SQL, Pandas, and statistical rigour. Owns A/B experimentation for the growth pod.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Pandas",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "A/B Testing",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Statistics",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Tableau",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Looker",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Pricing Experimentation Framework",
+        "description": "A/B testing platform with sequential testing and CUPED variance reduction.",
+        "tech_stack": [
+          "Python",
+          "SQL",
+          "Pandas"
+        ],
+        "impact": "Detected +4.2% conversion lift; saved 6 weeks of experimentation time",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "E-commerce"
+      }
+    ],
+    "experience": [
+      {
+        "company": "BrightCart",
+        "title": "Data Scientist",
+        "start_year": 2024,
+        "end_year": null,
+        "description": "Growth pod analytics + experimentation.",
+        "domain": "E-commerce",
+        "seniority_level": 2
+      },
+      {
+        "company": "BrightCart",
+        "title": "Data Analyst",
+        "start_year": 2023,
+        "end_year": 2024,
+        "description": "Dashboards, ad-hoc analyses.",
+        "domain": "E-commerce",
+        "seniority_level": 2
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Industrial Engineering",
+        "institution": "IIT Delhi",
+        "year": 2023
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "e-commerce"
+    ],
+    "created_at": "2026-06-30T17:43:58.328969+00:00"
+  },
+  {
+    "id": "c-arjun",
+    "name": "Arjun Mehta",
+    "title": "Software Engineer",
+    "location": "Pune",
+    "email": null,
+    "avatar_seed": "arjun",
+    "total_experience_years": 2.0,
+    "summary": "Full-stack developer interested in AI. Claims expertise across many areas.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Java",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      },
+      {
+        "name": "JavaScript",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 18,
+        "evidence": null
+      },
+      {
+        "name": "Deep Learning",
+        "category": null,
+        "last_used_months_ago": 18,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 12,
+        "evidence": null
+      },
+      {
+        "name": "Blockchain",
+        "category": null,
+        "last_used_months_ago": 24,
+        "evidence": null
+      },
+      {
+        "name": "React",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Node.js",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Inventory Web App",
+        "description": "CRUD inventory app for SMB.",
+        "tech_stack": [
+          "JavaScript",
+          "Node.js",
+          "React"
+        ],
+        "impact": null,
+        "deployed": true,
+        "has_metrics": false,
+        "domain": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "InfoEdge",
+        "title": "Software Engineer",
+        "start_year": 2023,
+        "end_year": null,
+        "description": "CRUD backend services.",
+        "domain": null,
+        "seniority_level": 2
+      },
+      {
+        "company": "Wipro",
+        "title": "Trainee",
+        "start_year": 2022,
+        "end_year": 2023,
+        "description": "Internal tooling.",
+        "domain": null,
+        "seniority_level": 1
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "ECE",
+        "institution": "MIT Pune",
+        "year": 2022
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.328989+00:00"
+  },
+  {
+    "id": "c-meera",
+    "name": "Dr. Meera Krishnan",
+    "title": "ML Research Scientist",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "meera",
+    "total_experience_years": 7.0,
+    "summary": "PhD ML researcher with strong publication record. Limited production deployment experience but deep theoretical foundation in deep learning.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Deep Learning",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Computer Vision",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Transformers",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "NLP",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Self-supervised Vision Pretraining",
+        "description": "Novel SSL objective for medical imaging. Published at NeurIPS 2023.",
+        "tech_stack": [
+          "PyTorch",
+          "Python"
+        ],
+        "impact": "220 citations",
+        "deployed": false,
+        "has_metrics": true,
+        "domain": "Healthcare"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Indian Institute of Science",
+        "title": "Postdoc Researcher",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "Research on self-supervised learning.",
+        "domain": null,
+        "seniority_level": 4
+      },
+      {
+        "company": "IISc",
+        "title": "PhD Researcher",
+        "start_year": 2017,
+        "end_year": 2022,
+        "description": "PhD in computer vision.",
+        "domain": null,
+        "seniority_level": 2
+      }
+    ],
+    "education": [
+      {
+        "degree": "PhD",
+        "field": "Computer Science",
+        "institution": "IISc Bangalore",
+        "year": 2022
+      },
+      {
+        "degree": "M.Tech",
+        "field": "Computer Science",
+        "institution": "IISc Bangalore",
+        "year": 2017
+      }
+    ],
+    "achievements": [
+      "12 publications",
+      "Reviewer for ICML, NeurIPS"
+    ],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.329008+00:00"
+  },
+  {
+    "id": "c-tanvi",
+    "name": "Tanvi Shah",
+    "title": "Senior Frontend Engineer",
+    "location": "Mumbai",
+    "email": null,
+    "avatar_seed": "tanvi",
+    "total_experience_years": 5.0,
+    "summary": "React specialist building delightful interfaces.",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "TypeScript",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "React",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Next.js",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Tailwind",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "GraphQL",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Design System v3",
+        "description": "Built React design system with 60+ components.",
+        "tech_stack": [
+          "React",
+          "TypeScript",
+          "Tailwind"
+        ],
+        "impact": null,
+        "deployed": true,
+        "has_metrics": true,
+        "domain": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "BrightCart",
+        "title": "Senior Frontend Engineer",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "Led web platform team.",
+        "domain": null,
+        "seniority_level": 4
+      },
+      {
+        "company": "Flipkart",
+        "title": "Frontend Engineer",
+        "start_year": 2019,
+        "end_year": 2022,
+        "description": "Catalog UI.",
+        "domain": null,
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "DTU",
+        "year": 2019
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "e-commerce"
+    ],
+    "created_at": "2026-06-30T17:43:58.329024+00:00"
+  },
+  {
+    "id": "c-rohan",
+    "name": "Rohan Banerjee",
+    "title": "Backend Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "rohan",
+    "total_experience_years": 3.0,
+    "summary": "Backend engineer who also dabbles in ML inference and feature pipelines.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "PostgreSQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Redis",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "REST API",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 8,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Recommendation API",
+        "description": "Served ML recommendation models behind a FastAPI gateway with Redis cache.",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "Redis",
+          "Docker"
+        ],
+        "impact": "P95 latency 80ms, 50RPS sustained",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "E-commerce"
+      }
+    ],
+    "experience": [
+      {
+        "company": "ShopOptix",
+        "title": "Backend Engineer",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "Owned recommendation serving stack.",
+        "domain": null,
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "Jadavpur University",
+        "year": 2022
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "e-commerce"
+    ],
+    "created_at": "2026-06-30T17:43:58.329078+00:00"
+  },
+  {
+    "id": "c-kavya",
+    "name": "Kavya Nair",
+    "title": "Cloud Platform Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "kavya",
+    "total_experience_years": 4.0,
+    "summary": "Cloud platform engineer specialising in AWS + Kubernetes infrastructure.",
+    "skills": [
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubernetes",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Terraform",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "CI/CD",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Prometheus",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Multi-region K8s rollout",
+        "description": "Designed multi-region EKS clusters with Argo CD GitOps.",
+        "tech_stack": [
+          "AWS",
+          "Kubernetes",
+          "Terraform"
+        ],
+        "impact": "99.99% uptime over 18 months",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "CloudPulse",
+        "title": "Platform Engineer",
+        "start_year": 2021,
+        "end_year": null,
+        "description": "Platform team",
+        "domain": null,
+        "seniority_level": 4
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "NIT Surathkal",
+        "year": 2021
+      }
+    ],
+    "achievements": [],
+    "certifications": [
+      "AWS Solutions Architect Pro",
+      "CKA"
+    ],
+    "github_active": true,
+    "domains": [
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.329094+00:00"
+  },
+  {
+    "id": "c-aditya",
+    "name": "Aditya Rao",
+    "title": "Senior Python Backend Engineer",
+    "location": "Hyderabad",
+    "email": null,
+    "avatar_seed": "aditya",
+    "total_experience_years": 6.5,
+    "summary": "Long-time Django + Postgres engineer transitioning to FastAPI.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Django",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "PostgreSQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "REST API",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Celery",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Redis",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Telemed Platform",
+        "description": "Backend for telemedicine consultations with Django + PostgreSQL.",
+        "tech_stack": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Docker",
+          "Celery"
+        ],
+        "impact": "2M+ consultations served",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Healthcare"
+      }
+    ],
+    "experience": [
+      {
+        "company": "MedSphere",
+        "title": "Senior Backend Engineer",
+        "start_year": 2020,
+        "end_year": null,
+        "description": "Led backend team.",
+        "domain": "Healthcare",
+        "seniority_level": 4
+      },
+      {
+        "company": "Freshworks",
+        "title": "Backend Engineer",
+        "start_year": 2018,
+        "end_year": 2020,
+        "description": "SaaS APIs.",
+        "domain": null,
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "IIIT Hyderabad",
+        "year": 2018
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "healthcare",
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.329111+00:00"
+  },
+  {
+    "id": "c-naman",
+    "name": "Naman Gupta",
+    "title": "Data Engineer",
+    "location": "Gurugram",
+    "email": null,
+    "avatar_seed": "naman",
+    "total_experience_years": 3.5,
+    "summary": "Built ETL pipelines and feature stores for ML teams.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Airflow",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Spark",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kafka",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "dbt",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "Snowflake",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Feature Store",
+        "description": "Built feature store with Feast + Snowflake for ML team.",
+        "tech_stack": [
+          "Python",
+          "Airflow",
+          "Snowflake"
+        ],
+        "impact": "200+ features, 30 ML models consuming",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Fintech"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Northwind Capital",
+        "title": "Data Engineer",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "ML feature platform.",
+        "domain": "Fintech",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "IIIT Delhi",
+        "year": 2022
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "fintech"
+    ],
+    "created_at": "2026-06-30T17:43:58.329126+00:00"
+  },
+  {
+    "id": "c-sneha",
+    "name": "Sneha Pillai",
+    "title": "ML Engineer Intern \u2192 Junior",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "sneha",
+    "total_experience_years": 1.0,
+    "summary": "Recent grad with strong NLP coursework and LLM project portfolio.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "NLP",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Transformers",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "LangChain",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Embeddings",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Personal RAG Notebook",
+        "description": "Open-source RAG over personal markdown notes using LangChain + Chroma.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "Chroma",
+          "OpenAI"
+        ],
+        "impact": "120 GitHub stars",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "AI/ML"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Vega AI Labs",
+        "title": "ML Intern",
+        "start_year": 2024,
+        "end_year": null,
+        "description": "Working on RAG evaluation.",
+        "domain": "AI/ML",
+        "seniority_level": 1
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "NIT Calicut",
+        "year": 2024
+      }
+    ],
+    "achievements": [
+      "Winner, college hackathon"
+    ],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.329141+00:00"
+  },
+  {
+    "id": "c-deepak",
+    "name": "Deepak Singh",
+    "title": "ML Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "deepak",
+    "total_experience_years": 4.0,
+    "summary": "ML engineer with broad experience across multiple companies.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Churn Model",
+        "description": "Built churn prediction model for telco.",
+        "tech_stack": [
+          "Python",
+          "PyTorch"
+        ],
+        "impact": "AUC 0.84",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "StartupA",
+        "title": "ML Engineer",
+        "start_year": 2025,
+        "end_year": null,
+        "description": "Recommendation models.",
+        "domain": null,
+        "seniority_level": 3
+      },
+      {
+        "company": "StartupB",
+        "title": "ML Engineer",
+        "start_year": 2024,
+        "end_year": 2025,
+        "description": "Computer vision.",
+        "domain": null,
+        "seniority_level": 3
+      },
+      {
+        "company": "StartupC",
+        "title": "Data Scientist",
+        "start_year": 2023,
+        "end_year": 2024,
+        "description": "Analytics dashboards.",
+        "domain": null,
+        "seniority_level": 2
+      },
+      {
+        "company": "StartupD",
+        "title": "ML Intern",
+        "start_year": 2022,
+        "end_year": 2023,
+        "description": "Internship.",
+        "domain": null,
+        "seniority_level": 1
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "VIT Vellore",
+        "year": 2022
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.329157+00:00"
+  },
+  {
+    "id": "c-pooja",
+    "name": "Pooja Menon",
+    "title": "Senior Data Analyst",
+    "location": "Mumbai",
+    "email": null,
+    "avatar_seed": "pooja",
+    "total_experience_years": 4.5,
+    "summary": "Senior analyst with strong A/B testing and causal inference background.",
+    "skills": [
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Pandas",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "A/B Testing",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Statistics",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Tableau",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Causal Inference",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Looker",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Pricing Causal Analysis",
+        "description": "Causal inference study on price elasticity using DiD and synthetic control.",
+        "tech_stack": [
+          "Python",
+          "SQL",
+          "Pandas"
+        ],
+        "impact": "Informed $4M pricing decision",
+        "deployed": false,
+        "has_metrics": true,
+        "domain": "E-commerce"
+      }
+    ],
+    "experience": [
+      {
+        "company": "BrightCart",
+        "title": "Senior Analyst",
+        "start_year": 2021,
+        "end_year": null,
+        "description": "Growth & pricing analytics.",
+        "domain": "E-commerce",
+        "seniority_level": 4
+      }
+    ],
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Statistics",
+        "institution": "ISI Kolkata",
+        "year": 2021
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "e-commerce"
+    ],
+    "created_at": "2026-06-30T17:43:58.329173+00:00"
+  },
+  {
+    "id": "c-arnav",
+    "name": "Arnav Joshi",
+    "title": "DevOps Engineer",
+    "location": "Pune",
+    "email": null,
+    "avatar_seed": "arnav",
+    "total_experience_years": 5.0,
+    "summary": "DevOps with Kubernetes + Terraform expertise.",
+    "skills": [
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubernetes",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Terraform",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "CI/CD",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "GitOps Rollout",
+        "description": "Argo CD GitOps for 40 services.",
+        "tech_stack": [
+          "Kubernetes",
+          "AWS"
+        ],
+        "impact": null,
+        "deployed": true,
+        "has_metrics": true,
+        "domain": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Persistent",
+        "title": "DevOps",
+        "start_year": 2020,
+        "end_year": null,
+        "description": "Platform team.",
+        "domain": null,
+        "seniority_level": 4
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "COEP",
+        "year": 2020
+      }
+    ],
+    "achievements": [],
+    "certifications": [
+      "CKA"
+    ],
+    "github_active": true,
+    "domains": [
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.329213+00:00"
+  },
+  {
+    "id": "c-shreya",
+    "name": "Shreya Pandit",
+    "title": "ML Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "shreya",
+    "total_experience_years": 3.0,
+    "summary": "ML engineer focused on NLP and recommendation systems.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "NLP",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Transformers",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      },
+      {
+        "name": "LLM",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Sentiment Pipeline",
+        "description": "Production BERT sentiment classifier for reviews.",
+        "tech_stack": [
+          "Python",
+          "PyTorch",
+          "FastAPI",
+          "Docker"
+        ],
+        "impact": "F1 0.89 on prod traffic",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "E-commerce"
+      }
+    ],
+    "experience": [
+      {
+        "company": "ShopOptix",
+        "title": "ML Engineer",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "NLP team.",
+        "domain": "E-commerce",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "IIIT Bangalore",
+        "year": 2022
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "e-commerce",
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.329232+00:00"
+  },
+  {
+    "id": "c-karthik",
+    "name": "Karthik Subramanian",
+    "title": "Staff ML Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "karthik",
+    "total_experience_years": 9.0,
+    "summary": "Staff ML engineer with cross-functional leadership across fintech and ad-tech.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "TensorFlow",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubernetes",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "MLflow",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Feature Engineering",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kafka",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Model Deployment",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Ad Bidding Platform",
+        "description": "Real-time bidding ML platform processing 100K QPS.",
+        "tech_stack": [
+          "Python",
+          "PyTorch",
+          "Kafka",
+          "Kubernetes",
+          "AWS"
+        ],
+        "impact": "+18% ROAS, $40M revenue uplift",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Adtech"
+      }
+    ],
+    "experience": [
+      {
+        "company": "AdNova",
+        "title": "Staff ML Engineer",
+        "start_year": 2021,
+        "end_year": null,
+        "description": "Led ML platform org of 10.",
+        "domain": "Adtech",
+        "seniority_level": 5
+      },
+      {
+        "company": "Northwind Capital",
+        "title": "Senior ML Engineer",
+        "start_year": 2018,
+        "end_year": 2021,
+        "description": "Fraud + risk models.",
+        "domain": "Fintech",
+        "seniority_level": 4
+      },
+      {
+        "company": "Quantiphi",
+        "title": "ML Engineer",
+        "start_year": 2016,
+        "end_year": 2018,
+        "description": "Vision models.",
+        "domain": null,
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Tech",
+        "field": "Computer Science",
+        "institution": "IIT Madras",
+        "year": 2016
+      }
+    ],
+    "achievements": [
+      "Patent on bidding optimization"
+    ],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "fintech",
+      "adtech",
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.329255+00:00"
+  },
+  {
+    "id": "c-niharika",
+    "name": "Niharika Bose",
+    "title": "Product Data Scientist",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "niharika",
+    "total_experience_years": 2.5,
+    "summary": "Product DS with strong experimentation chops at consumer apps.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "A/B Testing",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Statistics",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Pandas",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Tableau",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 6,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Onboarding Funnel Experiment",
+        "description": "3-arm experiment on signup flow with sequential testing.",
+        "tech_stack": [
+          "Python",
+          "SQL"
+        ],
+        "impact": "+12% activation rate",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "E-commerce"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Cleartrip",
+        "title": "Product DS",
+        "start_year": 2023,
+        "end_year": null,
+        "description": "Experimentation lead for growth.",
+        "domain": null,
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "ECE",
+        "institution": "NIT Warangal",
+        "year": 2023
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "e-commerce"
+    ],
+    "created_at": "2026-06-30T17:43:58.329272+00:00"
+  },
+  {
+    "id": "c-yash",
+    "name": "Yash Agarwal",
+    "title": "LLM Engineer",
+    "location": "Remote",
+    "email": null,
+    "avatar_seed": "yash",
+    "total_experience_years": 2.0,
+    "summary": "LLM engineer building agentic systems and evaluation harnesses.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "LLM",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "LangChain",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Vector Search",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Qdrant",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Embeddings",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "RAG",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Transformers",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Agentic Researcher",
+        "description": "Multi-tool agent for technical research with deterministic eval.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "OpenAI",
+          "Qdrant"
+        ],
+        "impact": "Deployed for internal team of 20",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "AI/ML"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Vega AI Labs",
+        "title": "LLM Engineer",
+        "start_year": 2024,
+        "end_year": null,
+        "description": "Agentic systems.",
+        "domain": "AI/ML",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "IIT BHU",
+        "year": 2023
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.329291+00:00"
+  },
+  {
+    "id": "c-anika",
+    "name": "Anika Bhatt",
+    "title": "Computer Vision Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "anika",
+    "total_experience_years": 3.5,
+    "summary": "CV engineer with experience in medical imaging.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Computer Vision",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "OpenCV",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Deep Learning",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Chest X-Ray Triage",
+        "description": "CNN-based triage for chest X-rays deployed on K8s.",
+        "tech_stack": [
+          "Python",
+          "PyTorch",
+          "Docker"
+        ],
+        "impact": "AUC 0.94; in clinical pilot",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Healthcare"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Lumen Health",
+        "title": "ML Engineer",
+        "start_year": 2022,
+        "end_year": null,
+        "description": "Imaging team.",
+        "domain": "Healthcare",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Tech",
+        "field": "Computer Science",
+        "institution": "IIIT Hyderabad",
+        "year": 2022
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "healthcare",
+      "ai/ml"
+    ],
+    "created_at": "2026-06-30T17:43:58.329307+00:00"
+  },
+  {
+    "id": "c-jay",
+    "name": "Jay Patel",
+    "title": "Junior Backend Engineer",
+    "location": "Ahmedabad",
+    "email": null,
+    "avatar_seed": "jay",
+    "total_experience_years": 1.5,
+    "summary": "Junior backend with Django + FastAPI exposure.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Django",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PostgreSQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "REST API",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "E-commerce Cart API",
+        "description": "Built cart and checkout APIs.",
+        "tech_stack": [
+          "Python",
+          "Django",
+          "PostgreSQL"
+        ],
+        "impact": null,
+        "deployed": true,
+        "has_metrics": false,
+        "domain": "E-commerce"
+      }
+    ],
+    "experience": [
+      {
+        "company": "ShopOptix",
+        "title": "Backend Engineer",
+        "start_year": 2023,
+        "end_year": null,
+        "description": "Cart team.",
+        "domain": "E-commerce",
+        "seniority_level": 2
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "DAIICT",
+        "year": 2023
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "e-commerce"
+    ],
+    "created_at": "2026-06-30T17:43:58.329322+00:00"
+  },
+  {
+    "id": "c-divya",
+    "name": "Divya Suresh",
+    "title": "Senior Data Scientist",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "divya",
+    "total_experience_years": 6.0,
+    "summary": "Senior DS at a fintech with strong stats + ML background.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "SQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Machine Learning",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Pandas",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PyTorch",
+        "category": null,
+        "last_used_months_ago": 4,
+        "evidence": null
+      },
+      {
+        "name": "Statistics",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "A/B Testing",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Feature Engineering",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "XGBoost",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Underwriting Model",
+        "description": "Credit underwriting model with monotonic constraints.",
+        "tech_stack": [
+          "Python",
+          "XGBoost",
+          "SQL"
+        ],
+        "impact": "-22% default rate at constant approval",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Fintech"
+      }
+    ],
+    "experience": [
+      {
+        "company": "PayCircle",
+        "title": "Senior DS",
+        "start_year": 2020,
+        "end_year": null,
+        "description": "Risk modelling.",
+        "domain": "Fintech",
+        "seniority_level": 4
+      }
+    ],
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Mathematics",
+        "institution": "IIT Kanpur",
+        "year": 2020
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "fintech"
+    ],
+    "created_at": "2026-06-30T17:43:58.329340+00:00"
+  },
+  {
+    "id": "c-sahil",
+    "name": "Sahil Khan",
+    "title": "ML Platform Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "sahil",
+    "total_experience_years": 4.0,
+    "summary": "ML platform engineer with infra background.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Kubernetes",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "CI/CD",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "MLflow",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Airflow",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "AWS",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Model Monitoring",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Model Registry",
+        "description": "MLflow-based registry with CI/CD promotion gates.",
+        "tech_stack": [
+          "Python",
+          "MLflow",
+          "Docker",
+          "Kubernetes"
+        ],
+        "impact": "50+ models managed",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "Fintech"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Northwind Capital",
+        "title": "ML Platform Engineer",
+        "start_year": 2021,
+        "end_year": null,
+        "description": "Platform team.",
+        "domain": "Fintech",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "IIT Roorkee",
+        "year": 2021
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": true,
+    "domains": [
+      "fintech"
+    ],
+    "created_at": "2026-06-30T17:43:58.329357+00:00"
+  },
+  {
+    "id": "c-priyanka",
+    "name": "Priyanka Das",
+    "title": "Backend Engineer",
+    "location": "Bengaluru",
+    "email": null,
+    "avatar_seed": "priyanka",
+    "total_experience_years": 2.5,
+    "summary": "Backend engineer with FastAPI + GraphQL chops.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "FastAPI",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "GraphQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "PostgreSQL",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Docker",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "REST API",
+        "category": null,
+        "last_used_months_ago": 1,
+        "evidence": null
+      },
+      {
+        "name": "Redis",
+        "category": null,
+        "last_used_months_ago": 2,
+        "evidence": null
+      },
+      {
+        "name": "Celery",
+        "category": null,
+        "last_used_months_ago": 3,
+        "evidence": null
+      }
+    ],
+    "projects": [
+      {
+        "name": "Subscription API",
+        "description": "Subscription billing API with Stripe integration.",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "impact": "Processed $5M ARR",
+        "deployed": true,
+        "has_metrics": true,
+        "domain": "SaaS"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Freshworks",
+        "title": "Backend Engineer",
+        "start_year": 2023,
+        "end_year": null,
+        "description": "Billing team.",
+        "domain": "SaaS",
+        "seniority_level": 3
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "institution": "NIT Surathkal",
+        "year": 2023
+      }
+    ],
+    "achievements": [],
+    "certifications": [],
+    "github_active": false,
+    "domains": [
+      "saas"
+    ],
+    "created_at": "2026-06-30T17:43:58.329399+00:00"
+  }
+]

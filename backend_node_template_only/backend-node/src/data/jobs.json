@@ -1,0 +1,178 @@
+[
+  {
+    "id": "job-ml-fintech",
+    "title": "Senior Machine Learning Engineer",
+    "company": "Northwind Capital",
+    "location": "Bengaluru",
+    "seniority": "Senior",
+    "required_experience_years": 4.0,
+    "domain": "Fintech",
+    "must_have_skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "SQL",
+      "Model Deployment",
+      "Docker"
+    ],
+    "good_to_have_skills": [
+      "AWS",
+      "MLOps",
+      "Kafka",
+      "Feature Engineering",
+      "MLflow"
+    ],
+    "responsibilities": [
+      "Build fraud detection and credit-risk ML models",
+      "Own end-to-end model lifecycle from training to production",
+      "Collaborate with data engineering on real-time inference pipelines",
+      "Mentor junior engineers and review code"
+    ],
+    "description": "We are looking for a Senior ML Engineer with strong production experience to build and scale ML systems for fraud detection and credit risk modelling in a regulated fintech environment. The candidate should be comfortable owning models from research to deployment.",
+    "soft_skills": [
+      "ownership",
+      "communication"
+    ],
+    "education_min": "B.Tech",
+    "created_at": "2026-06-30T17:43:58.328778+00:00"
+  },
+  {
+    "id": "job-llm-eng",
+    "title": "LLM / NLP Engineer",
+    "company": "Vega AI Labs",
+    "location": "Remote (India)",
+    "seniority": "Mid",
+    "required_experience_years": 2.5,
+    "domain": "AI/ML",
+    "must_have_skills": [
+      "Python",
+      "NLP",
+      "LLM",
+      "Transformers",
+      "LangChain",
+      "Vector Search"
+    ],
+    "good_to_have_skills": [
+      "RAG",
+      "Embeddings",
+      "Prompt Engineering",
+      "FastAPI",
+      "Qdrant"
+    ],
+    "responsibilities": [
+      "Design RAG pipelines over enterprise knowledge bases",
+      "Fine-tune and evaluate open and closed LLMs",
+      "Ship LLM-powered features into production"
+    ],
+    "description": "Join our applied AI team building production LLM systems. You'll work on retrieval, evaluation, and prompt orchestration for enterprise customers.",
+    "soft_skills": [
+      "curiosity",
+      "communication"
+    ],
+    "education_min": "B.Tech",
+    "created_at": "2026-06-30T17:43:58.328800+00:00"
+  },
+  {
+    "id": "job-backend-py",
+    "title": "Backend Engineer (Python / FastAPI)",
+    "company": "Lumen Health",
+    "location": "Hyderabad",
+    "seniority": "Mid",
+    "required_experience_years": 3.0,
+    "domain": "Healthcare",
+    "must_have_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "REST API",
+      "Docker"
+    ],
+    "good_to_have_skills": [
+      "AWS",
+      "Redis",
+      "Celery",
+      "Kubernetes",
+      "GraphQL"
+    ],
+    "responsibilities": [
+      "Design and ship scalable REST APIs for the patient-facing app",
+      "Own service reliability, monitoring, and performance",
+      "Collaborate with frontend and data teams"
+    ],
+    "description": "Looking for a backend engineer to build HIPAA-aware Python services for our patient platform. Strong API design and database fundamentals are critical.",
+    "soft_skills": [
+      "collaboration"
+    ],
+    "education_min": "B.Tech",
+    "created_at": "2026-06-30T17:43:58.328807+00:00"
+  },
+  {
+    "id": "job-mlops",
+    "title": "MLOps Engineer",
+    "company": "Northwind Capital",
+    "location": "Bengaluru",
+    "seniority": "Senior",
+    "required_experience_years": 4.0,
+    "domain": "Fintech",
+    "must_have_skills": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Model Deployment",
+      "MLflow"
+    ],
+    "good_to_have_skills": [
+      "AWS",
+      "Airflow",
+      "Model Monitoring",
+      "Terraform",
+      "Kubeflow"
+    ],
+    "responsibilities": [
+      "Operate model deployment platform (training + inference)",
+      "Set up monitoring, drift detection, and retraining triggers",
+      "Partner with ML engineers on reliability"
+    ],
+    "description": "We need a senior MLOps engineer to harden our model serving platform. You'll own the path from notebook to production for 20+ models.",
+    "soft_skills": [
+      "ownership"
+    ],
+    "education_min": "B.Tech",
+    "created_at": "2026-06-30T17:43:58.328812+00:00"
+  },
+  {
+    "id": "job-data-sci",
+    "title": "Data Scientist (Analytics)",
+    "company": "BrightCart",
+    "location": "Mumbai",
+    "seniority": "Junior",
+    "required_experience_years": 1.5,
+    "domain": "E-commerce",
+    "must_have_skills": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Pandas",
+      "A/B Testing"
+    ],
+    "good_to_have_skills": [
+      "Tableau",
+      "Looker",
+      "Machine Learning",
+      "Causal Inference"
+    ],
+    "responsibilities": [
+      "Drive experimentation on growth and pricing",
+      "Build dashboards and analytical models",
+      "Translate business questions into rigorous analyses"
+    ],
+    "description": "You'll partner with product & growth to design experiments, mine our transaction data, and communicate insights to non-technical stakeholders.",
+    "soft_skills": [
+      "communication",
+      "storytelling"
+    ],
+    "education_min": "B.Tech",
+    "created_at": "2026-06-30T17:43:58.328816+00:00"
+  }
+]

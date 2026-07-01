@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment secrets
+.env
+
+# Large competition dataset (487 MB - exceeds GitHub limit)
+**/candidates.jsonl
+
+# Agent / AI-generated files
+CLAUDE*.md
+HireGraph_AI_Candidate_Ranking_System.md
+SECURITY_CHECKLIST.md
+bug_fixes_report.md
+walkthrough.md
+
+# Temp / scaffold folders
+fetched_source/
+production_node_ai_coding_pack*/
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+
+# Logs
+*.log
+npm-debug.log*

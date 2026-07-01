@@ -1,0 +1,73 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Filled in for the HireGraph AI Candidate Ranking Engine.
+# Fill in your Team identity details below.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "your-team-name-here"  # Used in leaderboard and announcements
+
+primary_contact:
+  name: "Full Name"
+  email: "primary@example.com"   # Used for all organizer communication
+  phone: "+91-XXXXXXXXXX"        # Used for outreach
+
+team_members:
+  - name: "Member 1 Full Name"
+    email: "member1@example.com"
+    role: "ML Engineer"
+  # Add more members as needed; solo participants list just one member
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+sandbox_link: "http://localhost:8000"  # Local test sandbox link (or HuggingFace Spaces)
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows OS"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Antigravity IDE"
+
+ai_usage_summary: |
+  Used Gemini Antigravity agent for architectural discussion, code structure design, and syntax bug fixing.
+  No candidate profile data was fed directly to external API servers during ranking execution.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Hybrid tf-idf semantic similarity and weight-driven heuristic scoring engine.
+  Detects and drops honeypots (via zero-duration skill checks and date-span inconsistencies) to relevance tier 0.
+  Applies exact 18-dimension scoring weights (Jaccard skill match, Gaussian experience decay, university tiers, domain relevancy).
+  Multiplies by availability and profile credibility signals.
+  Runtime is ~36 seconds for 100K candidates on a CPU-only environment.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
